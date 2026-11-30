@@ -4,6 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>이지혁 홈페이지</title>
+    <!-- 외부 스타일시트 -->
+    <link rel="stylesheet" href="./styles.css" />
+    <!-- 내부 스타일시트 -->
+    <style>
+      p {
+        color: blueviolet;
+      }
+    </style>
   </head>
 
   <body>
@@ -53,17 +61,19 @@
       <!-- UnOrdered list: 순서가 중요하지 않은 목록 -->
       <h3>UnOrdered list</h3>
       <ul>
-        <li>사과</li>
-        <li>바나나</li>
-        <li>오렌지</li>
+        <li id="apple">사과</li>
+        <li id="banana">바나나</li>
+        <li id="orange">오렌지</li>
       </ul>
 
       <!-- Ordered list: 순서가 중요한 목록 -->
       <h3>Ordered list</h3>
       <ol>
-        <li>list 1</li>
-        <li>list 2</li>
-        <li>list 3</li>
+        <li class="list top-item">list 1</li>
+        <li class="list">list 2</li>
+        <li class="list">list 3</li>
+        <li class="list">list 4</li>
+        <li class="list">list 5</li>
       </ol>
       <ol type="I">
         <li>list Ⅰ</li>
@@ -80,10 +90,26 @@
       <h3>정의 리스트 dl, dt, dd</h3>
       <dl>
         <dt>HTML</dt>
-        <dd>웹페이지의 구조를 정의하는 언어</dd>
+        <dd class="children">웹페이지의 구조를 정의하는 언어</dd>
         <dt>CSS</dt>
         <dd>웹페이지의 스타일을 정의하는 언어</dd>
       </dl>
     </div>
+    <!-- 결합자 -->
+    <div class="box">
+      부모 박스
+      <p class="children">자식 박스1</p>
+      <p class="children">자식 박스2</p>
+      <p class="children">자식 박스3</p>
+    </div>
+
+    <button type="button" class="btn">Click!!</button>
+
+    <!-- 박스모델 -->
+    <div class="box-model">contents</div>
+
+    <div class="box-model-expert">박스모델</div>
+
+    <div class="box-model-sizing">박스모델</div>
   </body>
 </html>
