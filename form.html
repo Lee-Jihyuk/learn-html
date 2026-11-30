@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form 요소 살펴보기</title>
+  </head>
+  <body>
+    <h2>Form의 다양한 입력 요소</h2>
+      <label for="userid">사용자 ID</label>
+      <input
+        type="text"
+        name="userid"
+        placeholder="ID를 입력해주세요"
+        id="userid"
+        required
+      />
+      <div>사용자 PassWord</div>
+      <input
+        type="password"
+        name="userpassword"
+        placeholder="비밀번호를 입력해주세요"
+        required
+      />
+
+      <!-- 로그인 버튼 - 첫번째 방법 -->
+      <!--input type="submit" value="로그인"/-->
+      <!-- 로그인 버튼 - 두번째 방법 -->
+      <button type="submit">로그인</button>
+
+      <!-- 입력 요소 선택 - checkbox-->
+      <h3>취미를 선택해주세요</h3>
+      <input type="checkbox" name="hobby" value="reading" id="reading"/> <label for="reading">독서</label>
+      <input type="checkbox" name="hobby" value="sports" id="sports"/> <label for="sports">운동</label>
+      <input type="checkbox" name="hobby" value="netflix" id="netflix"/> <label for="netflix">넷플릭스 보기</label>
+
+      <!-- 입력 요소 선택 - radio-->
+      <h3>성별을 선택해주세요</h3>
+      <input type="radio" name="gender" value="male" id="male"/><label for="male">남성</label>
+      <input type="radio" name="gender" value="female" id="female" /><label for="female">여성</label>
+
+      <!-- 입력 요소 선택 - selectbox-->
+      <h3>아래 음식중에서 한개를 선택해주세요</h3>
+      <select name="food" id="food"/>
+      <option value="">선택해주세요</option>
+      <option value="meat"> 고기</option>
+      <option value="sushi">초밥</option>
+      <option value="pizza">피자</option>
+      <option value="chicken">치킨</option>
+    </select>
+    </form>
+  </body>
+</html>
